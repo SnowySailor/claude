@@ -17,15 +17,15 @@
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high",
-      "autoCompactWindow": 350000
+      "autoCompactWindow": 500000
     },
     "claude-sonnet-5-5": {
       "effortLevel": "high",
-      "autoCompactWindow": 350000
+      "autoCompactWindow": 500000
     },
     "claude-haiku-5-5": {
       "effortLevel": "high",
-      "autoCompactWindow": 350000
+      "autoCompactWindow": 500000
     }
   },
   "promptSuggestionEnabled": false,
@@ -33,5 +33,5 @@
   "theme": "auto",
   "idleCompaction": false,
   "switchModelsOnFlag": false,
-  "autoContinueAtUsageLimit": false,
+  "autoContinueAtUsageLimit": false
 }
