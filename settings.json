@@ -30,7 +30,6 @@
   },
   "promptSuggestionEnabled": false,
   "awaySummaryEnabled": false,
-  "theme": "auto",
   "idleCompaction": false,
   "switchModelsOnFlag": false,
   "autoContinueAtUsageLimit": false
